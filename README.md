@@ -119,14 +119,6 @@ I am interested in opportunities involving:
 
 ---
 
-## GitHub Activity
-
-![Ijash's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ijash-ahmed-z&show_icons=true&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ijash-ahmed-z&layout=compact&hide_border=true)
-
----
-
 ## Contact
 
 - **Email:** aijaz2001ahmed@gmail.com
