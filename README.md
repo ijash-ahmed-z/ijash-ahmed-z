@@ -23,16 +23,63 @@ I transform complex corporate, regulatory and operational data into validated da
 
 ---
 
-## Analytics Skills
+## 🛠️ Data & Analytics Stack
 
-| Area | Skills |
-|---|---|
-| Data Analysis | SQL, Python, Pandas, NumPy, Excel, EDA, descriptive analysis |
-| Business Intelligence | Power BI, Tableau, Power Query, DAX, dashboard development |
-| Data Management | Data cleaning, profiling, validation, reconciliation and data modelling |
-| Business Analysis | KPI reporting, requirements interpretation, process documentation and workflow improvement |
-| Automation | Python automation, SQL automation, prompt engineering and LLM-assisted workflows |
-| Research | Corporate intelligence, regulatory filings, annual reports, boards and governance data |
+### 📊 Data Analysis & Programming
+
+<p align="left">
+  <img src="https://cdn.simpleicons.org/python" height="48" alt="Python" title="Python" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/pandas" height="48" alt="Pandas" title="Pandas" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/numpy" height="48" alt="NumPy" title="NumPy" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/microsoftsqlserver" height="48" alt="Microsoft SQL Server" title="Microsoft SQL Server" />
+</p>
+
+**Python · Pandas · NumPy · SQL · Microsoft SQL Server**
+
+---
+
+### 📈 Business Intelligence & Visualisation
+
+<p align="left">
+  <img src="https://cdn.simpleicons.org/powerbi" height="48" alt="Power BI" title="Power BI" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/tableau" height="48" alt="Tableau" title="Tableau" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/microsoftexcel" height="48" alt="Microsoft Excel" title="Microsoft Excel" />
+</p>
+
+**Power BI · Power Query · DAX · Tableau · Advanced Excel**
+
+---
+
+### ⚙️ Tools & Platforms
+
+<p align="left">
+  <img src="https://cdn.simpleicons.org/git" height="48" alt="Git" title="Git" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/github" height="48" alt="GitHub" title="GitHub" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/visualstudiocode" height="48" alt="Visual Studio Code" title="Visual Studio Code" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/jupyter" height="48" alt="Jupyter" title="Jupyter Notebook" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/jira" height="48" alt="Jira" title="Jira" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/databricks" height="48" alt="Databricks" title="Databricks" />
+</p>
+
+**Git · GitHub · VS Code · Jupyter Notebook · Jira · Databricks**
+
+---
+
+### 🔍 Analytics Capabilities
+
+`Data Cleaning` · `Data Profiling` · `Data Validation` · `Data Reconciliation`  
+`ETL` · `EDA` · `Data Modelling` · `KPI Reporting`  
+`Dashboard Development` · `Business Analysis` · `Workflow Automation`
 
 ---
 
